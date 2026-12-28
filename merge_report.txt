@@ -1,0 +1,646 @@
+=================================================================
+XEROX CONSUMABLE MERGE REPORT
+=================================================================
+
+Source JSON records: 1842
+Shop CSV rows:       165
+Final printer models: 485
+
+-----------------------------------------------------------------
+MERGE STATISTICS
+-----------------------------------------------------------------
+Shop consumables added: 307
+Shop rows with part numbers: 107
+Shop rows without part numbers: 58
+New printer models created: 112
+SKU consumables added: 23
+SKU bundles skipped: 29
+SKU already present in color column: 0
+Rows without model names: 0
+
+PART NUMBERS BY COLOR
+-----------------------------------------------------------------
+Cyan       (C ): 70
+Magenta    (M ): 68
+Yellow     (Y ): 75
+Black      (K ): 62
+White      (W ): 3
+Gold       (GD): 2
+Silver     (SV): 2
+Clear      (T ): 2
+SKU only   (  ): 23
+
+-----------------------------------------------------------------
+NEWLY CREATED PRINTER MODELS
+-----------------------------------------------------------------
+AltaLink B8145/55/70, B8245/55/70 (1 consumables)
+AltaLink C8030/C8035/C8045/C8055/C8070 (4 consumables)
+AltaLink C8130/35/45/55/70, C8230/35/45/55/70 (4 consumables)
+CopyCentre C20/WorkCentre M20i (1 consumables)
+Phaser 3040/WorkCentre 3045 (1 consumables)
+Phaser 3124 (1 consumables)
+Phaser 3150 (1 consumables)
+Phaser 3260 (0 consumables)
+Phaser 3260, WorkCentre 3215/3225 (0 consumables)
+Phaser 3320 (0 consumables)
+Phaser 3330 (0 consumables)
+Phaser 3330, WorkCentre 3335/3345 (0 consumables)
+Phaser 3600 (0 consumables)
+Phaser 3610 (0 consumables)
+Phaser 4600 (0 consumables)
+Phaser 4620 (0 consumables)
+Phaser 4622 (0 consumables)
+Phaser 5500 (1 consumables)
+Phaser 5550 (1 consumables)
+Phaser 6022 (4 consumables)
+Phaser 6022/WorkCentre 6027 (0 consumables)
+Phaser 6100 (1 consumables)
+Phaser 6110 (2 consumables)
+Phaser 6110MFP (2 consumables)
+Phaser 6115MFP (1 consumables)
+Phaser 6120 (1 consumables)
+Phaser 6128MFP (1 consumables)
+Phaser 6180 (5 consumables)
+Phaser 6180MFP (5 consumables)
+Phaser 6280 (1 consumables)
+Phaser 6360 (6 consumables)
+Phaser 6360Y (6 consumables)
+Phaser 6510/WorkCentre 6515 (9 consumables)
+Phaser 6600 (8 consumables)
+Phaser 6600/WorkCentre 6605 (0 consumables)
+Phaser 6700 (3 consumables)
+Phaser 7100 (3 consumables)
+Phaser 7400 (4 consumables)
+Phaser 7500 (2 consumables)
+Phaser 7760 (3 consumables)
+Phaser 7800 (4 consumables)
+VersaLink B400 (0 consumables)
+VersaLink B400/B405 (0 consumables)
+VersaLink B405 (0 consumables)
+VersaLink B600 (0 consumables)
+VersaLink B605 (0 consumables)
+VersaLink B610 (0 consumables)
+VersaLink B615 (0 consumables)
+VersaLink B625 (0 consumables)
+VersaLink B7025/B7030/B7035 (0 consumables)
+VersaLink B7125/B7130/B7135 (1 consumables)
+VersaLink C400 (12 consumables)
+VersaLink C400/C405 (0 consumables)
+VersaLink C405 (12 consumables)
+VersaLink C500/C505 (8 consumables)
+VersaLink C600 (4 consumables)
+VersaLink C600/C605 (4 consumables)
+VersaLink C605 (4 consumables)
+VersaLink C620 (4 consumables)
+VersaLink C620/C625 (4 consumables)
+Versalink C620/C625 (0 consumables)
+VersaLink C625 (4 consumables)
+VersaLink C7000 (4 consumables)
+VersaLink C7020/C7025/C7030 (4 consumables)
+VersaLink C7120/C7125/C7130 (4 consumables)
+VersaLink C8000 (5 consumables)
+VersaLink C8000W (4 consumables)
+VersaLink C9000 (5 consumables)
+AltaLink C8000 Series, WorkCentre 7400, 7500, 7800, 7800i Series, 7970/7970i, EC7836/EC7856 (1 consumables)
+WorkCentre 3215 (0 consumables)
+WorkCentre 3225 (0 consumables)
+WorkCentre 3315 (0 consumables)
+WorkCentre 3325 (0 consumables)
+WorkCentre 3335 (0 consumables)
+WorkCentre 3345 (0 consumables)
+WorkCentre 3615 (0 consumables)
+WorkCentre 3655 (0 consumables)
+WorkCentre 3655i (0 consumables)
+WorkCentre 5325/5330/5335 (1 consumables)
+WorkCentre 5865/5875/5890, 5865i/5875i/5890i (1 consumables)
+WorkCentre 5945/5955/5945i/5955i, AltaLink B8045/B8055/B8065/B8075/B8090 (1 consumables)
+WorkCentre 6027 (4 consumables)
+WorkCentre 6400 (3 consumables)
+WorkCentre 6605 (8 consumables)
+WorkCentre 6655 (4 consumables)
+WorkCentre 6655i (4 consumables)
+WorkCentre 7120/7125 (3 consumables)
+WorkCentre 7132/7232/7242 (1 consumables)
+WorkCentre 7220/7225 (3 consumables)
+WorkCentre 7220i/7225i (3 consumables)
+WorkCentre 7425/7428/7435 (2 consumables)
+WorkCentre 7525/7530/7535/7545/7556 (4 consumables)
+WorkCentre 7830/7835/7845/7855 (4 consumables)
+WorkCentre 7830i/7835i/7845i/7855i (4 consumables)
+WorkCentre 7970 (4 consumables)
+WorkCentre 7970i (4 consumables)
+WorkCentre EC7836/EC7856 (4 consumables)
+Xerox 700/700i (2 consumables)
+Xerox B205/B210/B215 (0 consumables)
+Xerox B225/B230/B235 (0 consumables)
+Xerox B305/B310/B315 (0 consumables)
+Xerox B410/VersaLink B415 (0 consumables)
+Xerox C230/C235 (8 consumables)
+Xerox C240/245/255/300/303/305, C/XC2432 (4 consumables)
+Xerox C240/C255/C300/C303/C305 (8 consumables)
+Xerox C300/C303/C305 (4 consumables)
+Xerox C310/C315 (8 consumables)
+Xerox C320/C325 (8 consumables)
+Xerox C410/VersaLink C415 (9 consumables)
+Xerox Color C60/C70/EC70 (8 consumables)
+Xerox D95A/D110/D125, ED95A/ED125 (1 consumables)
+Xerox MS/MX730 series and MS/MX830 series (3 consumables)
+
+-----------------------------------------------------------------
+METADATA CONFLICTS
+-----------------------------------------------------------------
+None
+
+-----------------------------------------------------------------
+ROWS WITHOUT MODEL NAMES
+-----------------------------------------------------------------
+None
+
+-----------------------------------------------------------------
+PRINTER MODEL SUMMARY
+-----------------------------------------------------------------
+4110, 4112/4127, 4590, 4595: 2 consumables
+AltaLink B8145/55/70, B8245/55/70: 1 consumables
+AltaLink C8000 Series, WorkCentre 7400, 7500, 7800, 7800i Series, 7970/7970i, EC7836/EC7856: 1 consumables
+AltaLink C8030/C8035/C8045/C8055/C8070: 4 consumables
+AltaLink C8130/35/45/55/70, C8230/35/45/55/70: 4 consumables
+CopyCentre C20/WorkCentre M20i: 1 consumables
+DC-116000/17000, AP-116000/17000: 1 consumables
+DC-156/186/1055/1085: 3 consumables
+DC-236/286/336, DC-II 2005/2055/3005, DC-III 2007/3007: 1 consumables
+DC-240/242/250/252, WC-7655/7665/7675: 2 consumables
+DC-240/242/250/252/260, WC-7655/7665/7675: 4 consumables
+DC-240/250/242/252/260, WC-7655/7665/7675/7755/7765/7775: 4 consumables
+DC-242/252/260: 4 consumables
+DC-450i/550i, DC-II4000/5010, AP-350i/450i/550i, AP-II3000/40000/5010: 3 consumables
+DC-5000: 4 consumables
+DC-5065/5065II/6075II, DocuCenter C5540i/6550i/7550i, DocuCenter II C5400/6500/7500, DocuCenter III C5500/6500/7600, ApeosPort C5540/6550/7550, AP-II C5400/6500/7500, AP-III C5500/6500/7600: 6 consumables
+DC-7000/8000: 4 consumables
+DC-900/1100, FX-4110/4590: 2 consumables
+DC-II C3000: 1 consumables
+DC-II C3000, DC-III C3100/C4100: 4 consumables
+DC-II6000/7000, AP-II6000/7000: 1 consumables
+DC-III C3100/C4100: 1 consumables
+DC-IV C5580/6680/7780: 6 consumables
+DCP 550/560/570/C60/C70, PrimeLink C9065/C9070, WC 7965/7975 (Color): 30 consumables
+Dell 7330dn: 2 consumables
+Digital Color Press 700: 6 consumables
+Digital Color Press 700/700i: 8 consumables
+DocuColor 240/242/250/252/260, Xerox WorkCentre 7655/7665/7675/7755/7765/7775 (Color): 4 consumables
+FUJITSU Printer XL-9450: 1 consumables
+Fuji XEROX DocuPrint C3450d: 4 consumables
+Fuji XEROX DocuPrint-C2450: 4 consumables
+Fuji XEROX DocuPrint-C3350: 6 consumables
+Fuji Xeorx  DocuPrint C2535: 5 consumables
+Fuji Xeorx DocuPrint 525A/2090: 2 consumables
+Fuji Xerox  DocuCentre IV-C5580/6680/7780,V-C5580/5585/6680/6685/7780/7785,ApeosPort IV-C5580/6680/7780,V-C5580/5585/6680/6685/7780/7785/, ApeosPort-VII  C6688/7788: 15 consumables
+Fuji Xerox  DocuCentre-III C2200/2201/2205/3300/3305/ApeosPort-III2200/3300: 5 consumables
+Fuji Xerox  DocuCentre-III C2200/2205/3300/3305/ApeosPort-III2200/3300: 5 consumables
+Fuji Xerox  DocuCentre-IV2270/2275/3370/3371/3373/3375/, 4470/4475/5570/5575,ApeosPort-C2270/2275/3370/3371/, 3373/3375/4470/4475/5570/5575: 6 consumables
+Fuji Xerox  DocuPrint C1190: 2 consumables
+Fuji Xerox  DocuPrint C2100/3210: 4 consumables
+Fuji Xerox  DocuPrint C2120: 5 consumables
+Fuji Xerox  DocuPrint C2200/3300: 4 consumables
+Fuji Xerox  DocuPrint C4000 d: 5 consumables
+Fuji Xerox 700i/700 Digital Color Press /Color C75 Press/J75 Press: 25 consumables
+Fuji Xerox ApeosPort 2560/3060/3560  DocuCentre V2060/3060/3065,ApeosPort V2060/3060/3065: 1 consumables
+Fuji Xerox ApeosPort 2560/3060/3560 DocuCentre V2060/3060/3065,ApeosPort V2060/3060/3065: 2 consumables
+Fuji Xerox ApeosPort 4570/5570: 4 consumables
+Fuji Xerox ApeosPort Print C4570/5570: 14 consumables
+Fuji Xerox ApeosPort-V 4020: 1 consumables
+Fuji Xerox ApeosPort-V C3320: 12 consumables
+Fuji Xerox ApeosPort-V C3320, Fuji Xerox DocuPrint CM415: 4 consumables
+Fuji Xerox ApeosPort-VI C3370/C3371/C4471/C5571/C6671/7771, DocuCentre-VI C2271/C3370/C3371/C4471: 5 consumables
+Fuji Xerox ApeosPort-VI C3370/C3371/C4471/C5571/C6671/7771, DocuCentre-VI C2271/C3370/C3371/C4471, ApeosPort-VII C7773 / C6673 / C5573 / C4473 / C3373 / C3372, DocuCentre-VII C4473 / C3373 / C3372 / C2273, ApeosPort C3070/3570/4570/5570/6570/7070: 14 consumables
+Fuji Xerox ApeosPort-VII 5021/4021/DocuPrint P475 AP: 1 consumables
+Fuji Xerox ApeosPort-VII C2273/3372/3373/4473/5573/6673/7773: 4 consumables
+Fuji Xerox ApeosPort-VII C4421 / C3321, DocuPrint CP475 AP: 12 consumables
+Fuji Xerox ApeosPort-VII CP3322/VI CP4422: 4 consumables
+Fuji Xerox ApeosPort-VII P4022: 3 consumables
+Fuji Xerox Color 550/560/570/C60/C70 PrimeLink C9065/C9070: 4 consumables
+Fuji Xerox Color 800 Press/1000 Press: 9 consumables
+Fuji Xerox DociPrint P235db/P235d, Fuji Xerox DociPrint P275dw/M225dw/M235z/M275z/M285z/P285dw: 2 consumables
+Fuji Xerox DociPrintM285z/P285dw: 1 consumables
+Fuji Xerox DocuCentre 1050cp/1050dc/1080/2000/2003/2050/2050ct/2050dc: 1 consumables
+Fuji Xerox DocuCentre 155/185/1055/1085: 1 consumables
+Fuji Xerox DocuCentre 156/186/1055/1085: 2 consumables
+Fuji Xerox DocuCentre 900/1100/4110/4112/4127/4590/9000: 2 consumables
+Fuji Xerox DocuCentre C5540/C6550/C7550, ApeosPort-II C5400/C6500/C7500, ApeosPort-III C5500/C6500/C7600,DocuColor 5065/5065 II/ 6075 II, DocuCenter C5540 I/C6550 I/ C7550 I, DocuCenter II C5400/C6500/C7500DocuCenter III C5500/C6500/C7600: 12 consumables
+Fuji Xerox DocuCentre III C3100/4100: 1 consumables
+Fuji Xerox DocuCentre IV2056/2058: 2 consumables
+Fuji Xerox DocuCentre IV2060/3060/3065,ApeosPort IV2060/3060/3065: 4 consumables
+Fuji Xerox DocuCentre SC2020: 13 consumables
+Fuji Xerox DocuCentre SC2020/2022/2021: 1 consumables
+Fuji Xerox DocuCentre SC2021: 4 consumables
+Fuji Xerox DocuCentre V2060/3060/1060: 1 consumables
+Fuji Xerox DocuCentre V2060/3060/3065,ApeosPort V3060/3065: 2 consumables
+Fuji Xerox DocuCentre a235/a285/f235/f285: 2 consumables
+Fuji Xerox DocuCentre-236/286/336 DocuCentre-ll 2005/2055/3005 DC-III 2007/3007: 2 consumables
+Fuji Xerox DocuCentre-II C3000: 1 consumables
+Fuji Xerox DocuCentre-II C3000/III C3100/4100: 4 consumables
+Fuji Xerox DocuCentre-II6000/7000, ApeosPort-II6000/7000: 5 consumables
+Fuji Xerox DocuCentre-IV 3070/4070/5070,ApeosPort-IV 3070/4070/5070: 2 consumables
+Fuji Xerox DocuCentre-IV 5080/6080/7080/ApeosPort-IV 6080/7080,Xerox DocuCentre-V 5080/6080/7080/ApeosPort-V 6080/7080: 5 consumables
+Fuji Xerox DocuCentre-IV C2260/2263/2263L/2265: 20 consumables
+Fuji Xerox DocuCentre-IV C2260/C2263/C2265: 4 consumables
+Fuji Xerox DocuCentre-IV C4430/ApeosPort-IV C4430: 8 consumables
+Fuji Xerox DocuCentre-IV2270/2275/3370/3371/3373/3375/, 4470/4475/5570/5575,ApeosPort-C2270/2275/3370/3371/, 3373/3375/4470/4475/5570/5575,V2275/3373/3375/4475/, 5575/6675/7775: 2 consumables
+Fuji Xerox DocuCentre-IV2270/2275/3370/3371/3373/3375/4470/, 4475/5570/5575,ApeosPort-C2270/2275/3370/, 3371/3373/3375/4470/4475/5570/5575                                         Docucentre-V2275/3373/3375/4475/5575/6675/7775: 4 consumables
+Fuji Xerox DocuCentre-V 3070/4070,ApeosPort-V3070/4070: 2 consumables
+Fuji Xerox DocuCentre-V 4070/5070,ApeosPort-V4070/5070, ApeosPort 4570/5570: 3 consumables
+Fuji Xerox DocuCentre-V C2263/2263L/2265, ApeosPort C2060/2560: 4 consumables
+Fuji Xerox DocuCentre-V C2263/2263L/2265, ApeosPort C2060/2560/3060: 1 consumables
+Fuji Xerox DocuCentre-V C2263/2263L/2265, ApeosPort C3060/2060/2560: 8 consumables
+Fuji Xerox DocuCentre450 I/550 I DocuCentre-II 4000/5010 ApeosPort 350I/450I/550I ApeosPort-II 3000/3010/4000/5010: 4 consumables
+Fuji Xerox DocuCentreIV2270/2275/3371/3370/3373/3375/, 4470/4475/5570/5575,ApeosPortC2275/3371/3373/3375/4475/5575,V2275/3373/3375/4475/5575/6675/7775: 4 consumables
+Fuji Xerox DocuPrint 202/205/255/305: 2 consumables
+Fuji Xerox DocuPrint 205/255/305: 2 consumables
+Fuji Xerox DocuPrint 2055: 2 consumables
+Fuji Xerox DocuPrint 2108b: 2 consumables
+Fuji Xerox DocuPrint 3100 / 3000: 1 consumables
+Fuji Xerox DocuPrint 3105: 1 consumables
+Fuji Xerox DocuPrint 3200d, Fuji Xerox DocuPrint 3500d/4400d: 2 consumables
+Fuji Xerox DocuPrint 3500d/4400d: 1 consumables
+Fuji Xerox DocuPrint 4050: 1 consumables
+Fuji Xerox DocuPrint 4405d/3505d/3205d: 3 consumables
+Fuji Xerox DocuPrint 4408d/3508d/3208d: 2 consumables
+Fuji Xerox DocuPrint 5100d: 2 consumables
+Fuji Xerox DocuPrint 5105d: 2 consumables
+Fuji Xerox DocuPrint C1100/2110: 4 consumables
+Fuji Xerox DocuPrint C1110: 5 consumables
+Fuji Xerox DocuPrint C2250/C2255/C3360, Sambo e-Laser CA3250: 5 consumables
+Fuji Xerox DocuPrint C2428: 4 consumables
+Fuji Xerox DocuPrint C2550 d: 8 consumables
+Fuji Xerox DocuPrint C2555d/C3555d: 10 consumables
+Fuji Xerox DocuPrint C3050/3055: 2 consumables
+Fuji Xerox DocuPrint C3290FS: 4 consumables
+Fuji Xerox DocuPrint C3550 d: 8 consumables
+Fuji Xerox DocuPrint C5005d: 8 consumables
+Fuji Xerox DocuPrint CM118w/CM228fw/CP228w,CP118w/CP119w, DocuPrint CM115w/225w,CP115w/116w/225W: 7 consumables
+Fuji Xerox DocuPrint CM118w/CM228fw/CP228w,CP118w/CP119w, DocuPrint CM115w/225w,CP115w/116w/225W, Fuji Xerox DocuPrint CP105/205/215/CM205: 3 consumables
+Fuji Xerox DocuPrint CM118w/CM228fw/CP228w,CP118w/CP119w, DocuPrint CM115w/225w,CP115w/116w/225W, Fuji Xerox DocuPrint CP105/205/215/CM205, Fuji Xerox DocuPrint P205f/205fw/205b/M205b/P215b/M215b/M215ab/M215f: 1 consumables
+Fuji Xerox DocuPrint CM210z/CP210dw: 4 consumables
+Fuji Xerox DocuPrint CM310z/CP310dw: 12 consumables
+Fuji Xerox DocuPrint CM315z/CP315dw/CP318dw/CM318z: 12 consumables
+Fuji Xerox DocuPrint CM415: 8 consumables
+Fuji Xerox DocuPrint CM505d: 8 consumables
+Fuji Xerox DocuPrint CP105/205/215/CM205: 4 consumables
+Fuji Xerox DocuPrint CP305d/CM305df: 5 consumables
+Fuji Xerox DocuPrint CP405d/CM405df: 12 consumables
+Fuji Xerox DocuPrint CP505d: 4 consumables
+Fuji Xerox DocuPrint CP555d: 8 consumables
+Fuji Xerox DocuPrint M200fw/P200b: 1 consumables
+Fuji Xerox DocuPrint M255z/255df/P255d/255dw: 1 consumables
+Fuji Xerox DocuPrint M465: 2 consumables
+Fuji Xerox DocuPrint P205f/205fw/205b/M205b/P215b/M215b/M215ab/M215f: 2 consumables
+Fuji Xerox DocuPrint P240/340: 2 consumables
+Fuji Xerox DocuPrint P340: 1 consumables
+Fuji Xerox DocuPrint P350d: 1 consumables
+Fuji Xerox DocuPrint P355/368/365/M355: 3 consumables
+Fuji Xerox DocuPrint P450d/450ps: 1 consumables
+Fuji Xerox DocuPrint P455d/M455df: 3 consumables
+Fuji Xerox DocuPrint P505d: 2 consumables
+Fuji Xerox DocuPrint P508d: 1 consumables
+Fuji Xerox Docucentre 236/286/336, Fuji Xerox DocuCentre-II 2005/2055/3005, Fuji Xerox DocuCentre-III 2007/3007 (Mono): 3 consumables
+Fuji Xerox Docucolor 1450GA: 5 consumables
+Fuji Xerox Versant 2100 Press/3100 Press: 8 consumables
+Fuji Xerox Versant 80 Press/180 Press: 4 consumables
+Fuji Xerox Versant 80 Press/180 Press/2100 Press: 1 consumables
+Fujifilm  ApeosPort 3410SD: 1 consumables
+Fujifilm Apeos 3560/3060/2560: 3 consumables
+Fujifilm Apeos 4570/5570: 7 consumables
+Fujifilm Apeos 4620SDF/4620SZ/4620SX/ApeosPrint 4620SDN/4620SDW: 5 consumables
+Fujifilm Apeos 6340: 3 consumables
+Fujifilm Apeos 6340 / ApeosPrint 6340: 2 consumables
+Fujifilm Apeos Apeos C8180/C7580/C6580: 10 consumables
+Fujifilm Apeos C2450S: 12 consumables
+Fujifilm Apeos C2567/3067/3567/2061/2561/3061: 13 consumables
+Fujifilm Apeos C3060/C2560/C2060/C2360: 5 consumables
+Fujifilm Apeos C320 z/ApeosPrint C320 dw: 10 consumables
+Fujifilm Apeos C325 z / C325 dw /ApeosPrint C325 dw: 12 consumables
+Fujifilm Apeos C325 z / C325 dw /ApeosPrint C325 dw Apeos C328: 1 consumables
+Fujifilm Apeos C325 z / C325 dw /ApeosPrint C325 dw/Apeos C328: 5 consumables
+Fujifilm Apeos C328: 8 consumables
+Fujifilm Apeos C5240 / ApeosPrint C5240: 8 consumables
+Fujifilm Apeos C7070/C6570/C5570/C4570/C3570/C3070: 19 consumables
+Fujifilm Apeos C7070/C6570/C5570/C4570/C3570/C3070/C2570: 5 consumables
+Fujifilm ApeosPort Print C3320SD: 1 consumables
+Fujifilm ApeosPrint 3360 S/3960 S/4560 S: 3 consumables
+Fujifilm ApeosPrint 3360S: 1 consumables
+Fujifilm ApeosPrint 3360S/ApeosPrint 4560 S / 3960 S: 3 consumables
+Fujifilm ApeosPrint 3360S/ApeosPrint 4560S /3960S: 2 consumables
+Fujifilm ApeosPrint 4560 S/3960S: 2 consumables
+Fujifilm ApeosPrint 4830 / ApeosPrint 4830 JM: 3 consumables
+Fujifilm ApeosPrint 5330/Apeos 4830/5330: 3 consumables
+Fujifilm ApeosPrint C4030: 8 consumables
+Fujifilm ApeosPrint C4030 / C3530: 8 consumables
+Fujifilm ApeosPrint C4530 / C3530: 4 consumables
+Fujifilm ApeosPrint C5570: 5 consumables
+Fujifilm ApeosPrint C5570 / C4570: 12 consumables
+Fujifilm Revoria Press PC1120: 15 consumables
+Fujitsu VSP4540B: 1 consumables
+Fujixerox DocuPrint CP500d: 12 consumables
+Lexmark C930/935: 4 consumables
+Lexmark W840: 2 consumables
+Lexmark X850/852/854: 2 consumables
+Lexmark X940e/945e: 4 consumables
+NEC Multi-writer 3M530: 1 consumables
+NEC Multi-writer 3M570/3M550: 1 consumables
+NEC Multi-writer 3M570/3M550/3M530: 2 consumables
+NEC MultiWriter 3M570/3M550: 1 consumables
+NEC MultiWriter 7200: 3 consumables
+NEC MultiWriter 8600, NEC MultiWriter 8700/8800: 2 consumables
+NEC MultiWriter 8700/8800: 1 consumables
+Phaser 3040/WorkCentre 3045: 1 consumables
+Phaser 3124: 1 consumables
+Phaser 3150: 1 consumables
+Phaser 3260: 0 consumables
+Phaser 3260, WorkCentre 3215/3225: 0 consumables
+Phaser 3320: 0 consumables
+Phaser 3330: 0 consumables
+Phaser 3330, WorkCentre 3335/3345: 0 consumables
+Phaser 3600: 0 consumables
+Phaser 3610: 0 consumables
+Phaser 4600: 0 consumables
+Phaser 4620: 0 consumables
+Phaser 4622: 0 consumables
+Phaser 5500: 1 consumables
+Phaser 5550: 1 consumables
+Phaser 6022: 4 consumables
+Phaser 6022/WorkCentre 6027: 0 consumables
+Phaser 6100: 1 consumables
+Phaser 6110: 2 consumables
+Phaser 6110MFP: 2 consumables
+Phaser 6115MFP: 1 consumables
+Phaser 6120: 1 consumables
+Phaser 6128MFP: 1 consumables
+Phaser 6180: 5 consumables
+Phaser 6180MFP: 5 consumables
+Phaser 6280: 1 consumables
+Phaser 6360: 6 consumables
+Phaser 6360Y: 6 consumables
+Phaser 6510/WorkCentre 6515: 9 consumables
+Phaser 6600: 8 consumables
+Phaser 6600/WorkCentre 6605: 0 consumables
+Phaser 6700: 3 consumables
+Phaser 7100: 3 consumables
+Phaser 7400: 4 consumables
+Phaser 7500: 2 consumables
+Phaser 7760: 3 consumables
+Phaser 7800: 4 consumables
+Tally 9050n: 2 consumables
+VersaLink B400: 0 consumables
+VersaLink B400/B405: 0 consumables
+VersaLink B405: 0 consumables
+VersaLink B600: 0 consumables
+VersaLink B605: 0 consumables
+VersaLink B610: 0 consumables
+VersaLink B615: 0 consumables
+VersaLink B625: 0 consumables
+VersaLink B7025/B7030/B7035: 0 consumables
+VersaLink B7125/B7130/B7135: 1 consumables
+VersaLink C400: 12 consumables
+VersaLink C400/C405: 0 consumables
+VersaLink C405: 12 consumables
+VersaLink C500/C505: 8 consumables
+VersaLink C600: 4 consumables
+VersaLink C600/C605: 4 consumables
+VersaLink C605: 4 consumables
+VersaLink C620: 4 consumables
+VersaLink C620/C625: 4 consumables
+VersaLink C625: 4 consumables
+VersaLink C7000: 4 consumables
+VersaLink C7020/C7025/C7030: 4 consumables
+VersaLink C7120/C7125/C7130: 4 consumables
+VersaLink C8000: 5 consumables
+VersaLink C8000W: 4 consumables
+VersaLink C9000: 5 consumables
+Versalink C620/C625: 0 consumables
+WC-5222: 1 consumables
+WC-5222/5225/5230: 4 consumables
+WC-7132/7232/7242: 9 consumables
+WC-7755/7765/7775: 4 consumables
+WC-M118: 1 consumables
+WC-M118/123/128/133: 1 consumables
+WC-M123/128/133: 2 consumables
+WorkCentre 3215: 0 consumables
+WorkCentre 3225: 0 consumables
+WorkCentre 3315: 0 consumables
+WorkCentre 3325: 0 consumables
+WorkCentre 3335: 0 consumables
+WorkCentre 3345: 0 consumables
+WorkCentre 3615: 0 consumables
+WorkCentre 3655: 0 consumables
+WorkCentre 3655i: 0 consumables
+WorkCentre 5325/5330/5335: 1 consumables
+WorkCentre 5865/5875/5890, 5865i/5875i/5890i: 1 consumables
+WorkCentre 5945/5955/5945i/5955i, AltaLink B8045/B8055/B8065/B8075/B8090: 1 consumables
+WorkCentre 6027: 4 consumables
+WorkCentre 6400: 3 consumables
+WorkCentre 6605: 8 consumables
+WorkCentre 6655: 4 consumables
+WorkCentre 6655i: 4 consumables
+WorkCentre 7120/7125: 3 consumables
+WorkCentre 7132/7232/7242: 1 consumables
+WorkCentre 7220/7225: 3 consumables
+WorkCentre 7220i/7225i: 3 consumables
+WorkCentre 7425/7428/7435: 2 consumables
+WorkCentre 7525/7530/7535/7545/7556: 4 consumables
+WorkCentre 7830/7835/7845/7855: 4 consumables
+WorkCentre 7830i/7835i/7845i/7855i: 4 consumables
+WorkCentre 7970: 4 consumables
+WorkCentre 7970i: 4 consumables
+WorkCentre EC7836/EC7856: 4 consumables
+XEROX Phaser 6510N/DN/DNM/DNI ,  WorkCentre 6515N/DN/DNM/DNI: 4 consumables
+Xeorx Phaser C6130: 4 consumables
+Xerox  AltaLink B8045/B8055/B8065/B8075/B8090: 1 consumables
+Xerox  Iridress: 4 consumables
+Xerox  Phaser C6121: 2 consumables
+Xerox  Phaser C7750: 1 consumables
+Xerox 4110/4112/4127/4590/4595: 4 consumables
+Xerox 700/700i: 2 consumables
+Xerox AltaLinK C8030/C8035/C8045/C8055/C8070: 8 consumables
+Xerox AltaLink  B8145/B8155: 1 consumables
+Xerox AltaLink  B8145/B8155/B8170: 2 consumables
+Xerox AltaLink  B8170: 1 consumables
+Xerox AltaLink B8065/B8075/B8090: 1 consumables
+Xerox AltaLink C8130/8135: 4 consumables
+Xerox AltaLink C8130/8135/8145/8155/8170: 9 consumables
+Xerox AltaLink C8145/8155/8170: 4 consumables
+Xerox B1022/B1025: 2 consumables
+Xerox B205/B210/B215: 0 consumables
+Xerox B210/B205/B215: 5 consumables
+Xerox B225/B230/B235: 0 consumables
+Xerox B230/225/235: 1 consumables
+Xerox B305/B310/B315: 0 consumables
+Xerox B310/B305/B315: 1 consumables
+Xerox B410/VersaLink B415: 0 consumables
+Xerox C230/C235: 8 consumables
+Xerox C240/245/255/300/303/305, C/XC2432: 4 consumables
+Xerox C240/C255/C300/C303/C305: 8 consumables
+Xerox C300/C303/C305: 4 consumables
+Xerox C310/315: 17 consumables
+Xerox C310/C315: 8 consumables
+Xerox C320/C325: 8 consumables
+Xerox C410/VersaLink C415: 9 consumables
+Xerox CC/WC C/M 118/123/128/133 (Mono): 1 consumables
+Xerox Color 550/560/570: 12 consumables
+Xerox Color 550/560/570/C60/70: 2 consumables
+Xerox Color 550/560/570/C60/C70 PrimeLink C9065/C9070: 4 consumables
+Xerox Color 800 Press/1000 Press: 4 consumables
+Xerox Color C60/C70/EC70: 8 consumables
+Xerox Color C75 Press/J75 Press: 2 consumables
+Xerox Color-C60/70: 8 consumables
+Xerox D136: 3 consumables
+Xerox D95/110/125/136: 4 consumables
+Xerox D95A/D110/D125, ED95A/ED125: 1 consumables
+Xerox DC 700, Digital Colorpress 700/770/C75/J75 (Color): 4 consumables
+Xerox DP 4590, WC Pro 4110/4112/4127/4590/4595 (Mono): 1 consumables
+Xerox DocuCentre 220/230: 1 consumables
+Xerox DocuCentre A235/A285/F235/F285, Fuji Xerox ApeosPort 350i/450i (Mono): 3 consumables
+Xerox DocuCentre C450: 1 consumables
+Xerox DocuCentre SC2022: 7 consumables
+Xerox DocuColor 240/242/250/252/260 WorkCentre 7655//7665/7675/7755/7765/7775: 22 consumables
+Xerox DocuColor 5000: 9 consumables
+Xerox DocuPrint 180/181/210/211: 1 consumables
+Xerox DocuPrint 2050: 1 consumables
+Xerox DocuPrint 2055/2065/3055: 1 consumables
+Xerox DocuPrint 332/340/425/432/440: 1 consumables
+Xerox DocuPrint 405/505: 2 consumables
+Xerox DocuPrint C5005d/C5155d: 1 consumables
+Xerox DocuPrint C5155d: 8 consumables
+Xerox DocuPrint CP405d/CM405df: 4 consumables
+Xerox DocuPrint N24/40/32/N4025: 1 consumables
+Xerox DocuWide 6057/3037: 1 consumables
+Xerox Docucolor 7000/8000: 4 consumables
+Xerox MS/MX730 series and MS/MX830 series: 3 consumables
+Xerox Phaser 3010/3040 , Xerox WorkCentre 3045: 3 consumables
+Xerox Phaser 3100mfp: 1 consumables
+Xerox Phaser 3119: 1 consumables
+Xerox Phaser 3140/3155/3160: 6 consumables
+Xerox Phaser 3150: 1 consumables
+Xerox Phaser 3200: 1 consumables
+Xerox Phaser 3250: 1 consumables
+Xerox Phaser 3300: 2 consumables
+Xerox Phaser 3320: 4 consumables
+Xerox Phaser 3320,WorkCentre 3315/3325: 1 consumables
+Xerox Phaser 3420: 2 consumables
+Xerox Phaser 3428: 2 consumables
+Xerox Phaser 3435: 2 consumables
+Xerox Phaser 3450: 1 consumables
+Xerox Phaser 3500: 2 consumables
+Xerox Phaser 3600: 3 consumables
+Xerox Phaser 3610 WorkCentre 3615: 7 consumables
+Xerox Phaser 3610, WorkCentre 3615/3655: 1 consumables
+Xerox Phaser 3635mfp: 5 consumables
+Xerox Phaser 4118: 1 consumables
+Xerox Phaser 4500: 1 consumables
+Xerox Phaser 4510: 1 consumables
+Xerox Phaser 4600/4620: 1 consumables
+Xerox Phaser 4600/4620/4622: 5 consumables
+Xerox Phaser 5335: 1 consumables
+Xerox Phaser 5500: 1 consumables
+Xerox Phaser 5500 (Mono): 1 consumables
+Xerox Phaser 5500/5550: 2 consumables
+Xerox Phaser 5500/5550 (Mono): 2 consumables
+Xerox Phaser 5550dn: 1 consumables
+Xerox Phaser 6020/6022, WorkCentre 6025/6027: 8 consumables
+Xerox Phaser 6510/WorkCentre 6515n: 14 consumables
+Xerox Phaser 6510n/dn/dnm/dni/WorkCentre 6515n/dn/dnm/dni: 4 consumables
+Xerox Phaser 6600/,WorkCentre 6600/6605: 28 consumables
+Xerox Phaser 6600/,WorkCentre C6600/6605/6655 VersaLink C405/C400 Color MFP: 4 consumables
+Xerox Phaser 6700: 16 consumables
+Xerox Phaser 7100/7100n: 20 consumables
+Xerox Phaser 7760 (Color): 4 consumables
+Xerox Phaser 7800: 16 consumables
+Xerox Phaser C6000/C6010/WorkCentre 6015: 8 consumables
+Xerox Phaser C6100: 4 consumables
+Xerox Phaser C6110/C6110mfp: 8 consumables
+Xerox Phaser C6115mfp/6120/6120n: 4 consumables
+Xerox Phaser C6125: 8 consumables
+Xerox Phaser C6128: 8 consumables
+Xerox Phaser C6130: 4 consumables
+Xerox Phaser C6140: 8 consumables
+Xerox Phaser C6180: 8 consumables
+Xerox Phaser C6200/6250: 1 consumables
+Xerox Phaser C6250: 4 consumables
+Xerox Phaser C6270DN: 4 consumables
+Xerox Phaser C6280DN: 12 consumables
+Xerox Phaser C6300n/6300dn: 4 consumables
+Xerox Phaser C6300n/6300dn/6350dp/6350dt/6350dx: 5 consumables
+Xerox Phaser C6350dp/6350dt/6350dx: 4 consumables
+Xerox Phaser C6360: 8 consumables
+Xerox Phaser C6500,WorkCentre 6505: 9 consumables
+Xerox Phaser C7400: 4 consumables
+Xerox Phaser C7500: 16 consumables
+Xerox Phaser C7700: 1 consumables
+Xerox Phaser C7760/7760dn/7760dx/7760gx: 5 consumables
+Xerox PrimeLink C9065/C9070: 16 consumables
+Xerox Primelink B9100/B9110/B9125/B9136: 4 consumables
+Xerox VersaLink B400/B405: 8 consumables
+Xerox VersaLink B600/B605/B610/B615: 7 consumables
+Xerox VersaLink B7025/B7030/B7035: 6 consumables
+Xerox VersaLink B7125/B7130/B7135: 3 consumables
+Xerox VersaLink C400/C405: 4 consumables
+Xerox VersaLink C400N/DN/DNM/VersaLink C405: 32 consumables
+Xerox VersaLink C500/C505: 37 consumables
+Xerox VersaLink C600: 12 consumables
+Xerox VersaLink C600/C605: 24 consumables
+Xerox VersaLink C605: 12 consumables
+Xerox VersaLink C7000DN/C7000N: 17 consumables
+Xerox VersaLink C7020/7025/7030: 21 consumables
+Xerox VersaLink C7120/7125/C7130: 9 consumables
+Xerox VersaLink C8000: 16 consumables
+Xerox VersaLink C8000/C9000: 1 consumables
+Xerox VersaLink C8000W: 1 consumables
+Xerox VersaLink C9000: 24 consumables
+Xerox Versant 2100 Press/3100 Press: 4 consumables
+Xerox Versant 80 Press/180 Press/2100 Press: 1 consumables
+Xerox Versant 80 Press/180 Press/2100 Press/3100 Press: 2 consumables
+Xerox Versant 80 Press/180Press: 12 consumables
+Xerox Versant 80 Press/180Press, Fujifilm  Versant 180i Press/170i Press/SC170/SC180: 8 consumables
+Xerox WC 7132/7232/7242 (Color): 8 consumables
+Xerox WC Pro 265/275. WC5665/5675/5687/5765/5775/5790,5485/5855: 1 consumables
+Xerox WoKeCentre C7228/7235/7245/C7328/7335/7345/7346,C2128 /C2636 /C3545: 1 consumables
+Xerox WorkCentre 3020/3025: 1 consumables
+Xerox WorkCentre 3210/3220: 6 consumables
+Xerox WorkCentre 3215/3225 / Phaser 3052/3260: 4 consumables
+Xerox WorkCentre 3315: 2 consumables
+Xerox WorkCentre 3315/3325: 2 consumables
+Xerox WorkCentre 3325: 2 consumables
+Xerox WorkCentre 3335/3345/Phaser 3330: 7 consumables
+Xerox WorkCentre 3550: 5 consumables
+Xerox WorkCentre 3655: 7 consumables
+Xerox WorkCentre 4150: 3 consumables
+Xerox WorkCentre 4250/4260: 3 consumables
+Xerox WorkCentre 4265: 6 consumables
+Xerox WorkCentre 5016/5020: 1 consumables
+Xerox WorkCentre 5019/5021/5022/5024: 1 consumables
+Xerox WorkCentre 5030/5050/5632/5638,Pro 35/45/55/232/238, Document Centre 535/545/555: 1 consumables
+Xerox WorkCentre 518/520: 1 consumables
+Xerox WorkCentre 5222/5225/5230: 5 consumables
+Xerox WorkCentre 5222/5225/5230 (Mono): 1 consumables
+Xerox WorkCentre 5225/5230: 1 consumables
+Xerox WorkCentre 5325/5330/5335: 4 consumables
+Xerox WorkCentre 5765/5775/5790/5665/5675/5687: 1 consumables
+Xerox WorkCentre 5845/5855/5865/5875/5890: 1 consumables
+Xerox WorkCentre 5945 5955 AltaLink B8045 B8055 B8065 B8075 B8090: 1 consumables
+Xerox WorkCentre 5945/5955: 2 consumables
+Xerox WorkCentre 5945/5955, AltaLinK B8045/B8055/B8065/B8075/B8090: 1 consumables
+Xerox WorkCentre 5945/5955/5945i/5955i, AltaLink B8045/B8055/B8065/B8075/B8090: 1 consumables
+Xerox WorkCentre 6400: 12 consumables
+Xerox WorkCentre 6655/6655i: 12 consumables
+Xerox WorkCentre 7120/7125/7220/7225: 16 consumables
+Xerox WorkCentre 7132/7232/7242: 13 consumables
+Xerox WorkCentre 7425/7428/7435: 13 consumables
+Xerox WorkCentre 7525/7530/7535/7545/7556/7825/7830/7835/7845/7855/7970: 8 consumables
+Xerox WorkCentre 7525/7530/7535/7545/7556/7825/7830/7835/7845/7855/7970, AltaLinK C8030/C8035/C8045/C8055/C8070: 5 consumables
+Xerox WorkCentre M118 /118i: 1 consumables
+Xerox WorkCentre M118 /118i/123/128/C123/128/M123/128/C133/M133/WCP133: 1 consumables
+Xerox WorkCentre M123/128/C123/128/M123/128/C133/M133/WCP133: 2 consumables
+Xerox WorkCentre M20/20i/C20: 1 consumables
+Xerox WorkCentre M24/1632/2240,Docucolor 3535,CopyCentre C32,C40: 1 consumables
+Xerox WorkCentre PE120: 2 consumables
+Xerox WorkCentre PE220: 1 consumables
+Xerox WorkCentre Pro165/175/245/255/265/275.C165/C175/M165/M175,5645/5655/5655/5665/5675/5687/5740/5745/5755/5765/5775/5790/5840/5845/5855/5865/5875/5890, BooKMarK 40/55: 2 consumables
+Xerox WorkCentre Pro232/238/245/255,5735/5740/5745/5755, /5632/5638/5645/5655/5135/5150,BooKMarK 40/55: 2 consumables
