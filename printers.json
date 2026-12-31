@@ -15,7 +15,7 @@
                 },
                 {
                     "part_number": "006R01237",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "75000",
                     "region_zone": "",
@@ -61,7 +61,7 @@
                 },
                 {
                     "part_number": "CT200401",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "10500",
                     "region_zone": "",
@@ -114,7 +114,7 @@
             "consumables": [
                 {
                     "part_number": "006R01219",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "",
@@ -122,7 +122,7 @@
                 },
                 {
                     "part_number": "006R01220",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "34000",
                     "region_zone": "",
@@ -130,7 +130,7 @@
                 },
                 {
                     "part_number": "006R01221",
-                    "color": "",
+                    "color": "M",
                     "consumable_type": "toner",
                     "yield": "34000",
                     "region_zone": "",
@@ -138,7 +138,7 @@
                 },
                 {
                     "part_number": "006R01222",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "",
@@ -153,7 +153,7 @@
             "consumables": [
                 {
                     "part_number": "006R01223",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "",
@@ -161,7 +161,7 @@
                 },
                 {
                     "part_number": "006R01224",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "34000",
                     "region_zone": "",
@@ -169,7 +169,7 @@
                 },
                 {
                     "part_number": "006R01225",
-                    "color": "",
+                    "color": "M",
                     "consumable_type": "toner",
                     "yield": "34000",
                     "region_zone": "",
@@ -177,7 +177,7 @@
                 },
                 {
                     "part_number": "006R01226",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "",
@@ -192,7 +192,7 @@
             "consumables": [
                 {
                     "part_number": "006R90362",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "",
@@ -200,7 +200,7 @@
                 },
                 {
                     "part_number": "006R90363",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "34000",
                     "region_zone": "",
@@ -208,7 +208,7 @@
                 },
                 {
                     "part_number": "006R90364",
-                    "color": "",
+                    "color": "M",
                     "consumable_type": "toner",
                     "yield": "34000",
                     "region_zone": "",
@@ -216,7 +216,7 @@
                 },
                 {
                     "part_number": "006R90365",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "",
@@ -247,7 +247,7 @@
                 },
                 {
                     "part_number": "CT200719",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "25000",
                     "region_zone": "",
@@ -262,7 +262,7 @@
             "consumables": [
                 {
                     "part_number": "006R01247",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "22500",
                     "region_zone": "",
@@ -270,7 +270,7 @@
                 },
                 {
                     "part_number": "006R01248",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "22500",
                     "region_zone": "",
@@ -278,7 +278,7 @@
                 },
                 {
                     "part_number": "006R01249",
-                    "color": "",
+                    "color": "M",
                     "consumable_type": "toner",
                     "yield": "37500",
                     "region_zone": "",
@@ -286,7 +286,7 @@
                 },
                 {
                     "part_number": "006R01250",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "37500",
                     "region_zone": "",
@@ -317,7 +317,7 @@
                 },
                 {
                     "part_number": "CT200568",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "25000",
                     "region_zone": "",
@@ -325,7 +325,7 @@
                 },
                 {
                     "part_number": "CT200569",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "25000",
                     "region_zone": "",
@@ -333,7 +333,7 @@
                 },
                 {
                     "part_number": "CT200570",
-                    "color": "",
+                    "color": "M",
                     "consumable_type": "toner",
                     "yield": "25000",
                     "region_zone": "",
@@ -341,7 +341,7 @@
                 },
                 {
                     "part_number": "CT200571",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "25000",
                     "region_zone": "",
@@ -356,7 +356,7 @@
             "consumables": [
                 {
                     "part_number": "006R01199",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "25000",
                     "region_zone": "",
@@ -364,7 +364,7 @@
                 },
                 {
                     "part_number": "006R01200",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "25000",
                     "region_zone": "",
@@ -372,7 +372,7 @@
                 },
                 {
                     "part_number": "006R01201",
-                    "color": "",
+                    "color": "M",
                     "consumable_type": "toner",
                     "yield": "39000",
                     "region_zone": "",
@@ -380,7 +380,7 @@
                 },
                 {
                     "part_number": "006R01202",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "39000",
                     "region_zone": "",
@@ -403,7 +403,7 @@
                 },
                 {
                     "part_number": "CT200554",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "81000",
                     "region_zone": "",
@@ -433,7 +433,7 @@
             "consumables": [
                 {
                     "part_number": "CT200868(CT201197)",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "21000",
                     "region_zone": "",
@@ -441,7 +441,7 @@
                 },
                 {
                     "part_number": "CT200869",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "21000",
                     "region_zone": "",
@@ -449,7 +449,7 @@
                 },
                 {
                     "part_number": "CT200870",
-                    "color": "",
+                    "color": "M",
                     "consumable_type": "toner",
                     "yield": "5000",
                     "region_zone": "",
@@ -457,7 +457,7 @@
                 },
                 {
                     "part_number": "CT200871",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "5000",
                     "region_zone": "",
@@ -472,7 +472,7 @@
             "consumables": [
                 {
                     "part_number": "CT200943",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "76000",
                     "region_zone": "",
@@ -518,7 +518,7 @@
                 },
                 {
                     "part_number": "CT201586",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "",
@@ -526,7 +526,7 @@
                 },
                 {
                     "part_number": "CT201587",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "",
@@ -534,7 +534,7 @@
                 },
                 {
                     "part_number": "CT201588",
-                    "color": "",
+                    "color": "M",
                     "consumable_type": "toner",
                     "yield": "31700",
                     "region_zone": "",
@@ -542,7 +542,7 @@
                 },
                 {
                     "part_number": "CT201589",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "31700",
                     "region_zone": "",
@@ -812,7 +812,7 @@
                 },
                 {
                     "part_number": "330-3110",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "35000",
                     "region_zone": "",
@@ -843,7 +843,7 @@
                 },
                 {
                     "part_number": "CT201243",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "17500",
                     "region_zone": "",
@@ -851,7 +851,7 @@
                 },
                 {
                     "part_number": "CT201244",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "17500",
                     "region_zone": "",
@@ -859,7 +859,7 @@
                 },
                 {
                     "part_number": "CT201245",
-                    "color": "",
+                    "color": "M",
                     "consumable_type": "toner",
                     "yield": "17500",
                     "region_zone": "",
@@ -867,7 +867,7 @@
                 },
                 {
                     "part_number": "CT201246",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "17500",
                     "region_zone": "",
@@ -882,7 +882,7 @@
             "consumables": [
                 {
                     "part_number": "006R01379",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "20000",
                     "region_zone": "",
@@ -890,7 +890,7 @@
                 },
                 {
                     "part_number": "006R01380",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "20000",
                     "region_zone": "",
@@ -898,7 +898,7 @@
                 },
                 {
                     "part_number": "006R01381",
-                    "color": "",
+                    "color": "M",
                     "consumable_type": "toner",
                     "yield": "22000",
                     "region_zone": "",
@@ -906,7 +906,7 @@
                 },
                 {
                     "part_number": "006R01382",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "22000",
                     "region_zone": "",
@@ -914,7 +914,7 @@
                 },
                 {
                     "part_number": "006R01383",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "20000",
                     "region_zone": "",
@@ -922,7 +922,7 @@
                 },
                 {
                     "part_number": "006R01384",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "20000",
                     "region_zone": "",
@@ -930,7 +930,7 @@
                 },
                 {
                     "part_number": "006R01385",
-                    "color": "",
+                    "color": "M",
                     "consumable_type": "toner",
                     "yield": "22000",
                     "region_zone": "",
@@ -938,7 +938,7 @@
                 },
                 {
                     "part_number": "006R01386",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "22000",
                     "region_zone": "",
@@ -992,8 +992,8 @@
             "consumables": [
                 {
                     "part_number": "LB322B",
-                    "color": "MONO",
-                    "consumable_type": "",
+                    "color": "K",
+                    "consumable_type": "toner",
                     "yield": "15000",
                     "region_zone": "JPN",
                     "metered_sold": ""
@@ -1008,7 +1008,7 @@
                 {
                     "part_number": "CT202460",
                     "color": "C",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "6000",
                     "region_zone": "JPN",
                     "metered_sold": ""
@@ -1016,7 +1016,7 @@
                 {
                     "part_number": "CT202459",
                     "color": "K",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "5000",
                     "region_zone": "JPN",
                     "metered_sold": ""
@@ -1024,7 +1024,7 @@
                 {
                     "part_number": "CT202461",
                     "color": "M",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "6000",
                     "region_zone": "JPN",
                     "metered_sold": ""
@@ -1032,7 +1032,7 @@
                 {
                     "part_number": "CT202462",
                     "color": "Y",
-                    "consumable_type": "",
+                    "consumable_type": "Y",
                     "yield": "6000",
                     "region_zone": "JPN",
                     "metered_sold": ""
@@ -1047,7 +1047,7 @@
                 {
                     "part_number": "CT202452",
                     "color": "C",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "4000",
                     "region_zone": "JPN",
                     "metered_sold": ""
@@ -1055,7 +1055,7 @@
                 {
                     "part_number": "CT202451",
                     "color": "K",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "5000",
                     "region_zone": "JPN",
                     "metered_sold": ""
@@ -1063,7 +1063,7 @@
                 {
                     "part_number": "CT202453",
                     "color": "M",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "4000",
                     "region_zone": "JPN",
                     "metered_sold": ""
@@ -1071,7 +1071,7 @@
                 {
                     "part_number": "CT202454",
                     "color": "Y",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "4000",
                     "region_zone": "JPN",
                     "metered_sold": ""
@@ -1086,7 +1086,7 @@
                 {
                     "part_number": "CT201399",
                     "color": "C",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "4500",
                     "region_zone": "JPN",
                     "metered_sold": ""
@@ -1094,7 +1094,7 @@
                 {
                     "part_number": "CT350813",
                     "color": "COL",
-                    "consumable_type": "",
+                    "consumable_type": "drum",
                     "yield": "24000",
                     "region_zone": "JPN",
                     "metered_sold": ""
@@ -1102,7 +1102,7 @@
                 {
                     "part_number": "CT201398",
                     "color": "K",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "5000",
                     "region_zone": "JPN",
                     "metered_sold": ""
@@ -1110,7 +1110,7 @@
                 {
                     "part_number": "CT350812",
                     "color": "K",
-                    "consumable_type": "",
+                    "consumable_type": "drum",
                     "yield": "24000",
                     "region_zone": "JPN",
                     "metered_sold": ""
@@ -1118,7 +1118,7 @@
                 {
                     "part_number": "CT201400",
                     "color": "M",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "4500",
                     "region_zone": "JPN",
                     "metered_sold": ""
@@ -1126,7 +1126,7 @@
                 {
                     "part_number": "CT201401",
                     "color": "Y",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "4500",
                     "region_zone": "JPN",
                     "metered_sold": ""
@@ -1141,7 +1141,7 @@
                 {
                     "part_number": "CT200656",
                     "color": "C",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "8000",
                     "region_zone": "ASIA",
                     "metered_sold": ""
@@ -1149,7 +1149,7 @@
                 {
                     "part_number": "CT200655",
                     "color": "K",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "9000",
                     "region_zone": "ASIA",
                     "metered_sold": ""
@@ -1157,7 +1157,7 @@
                 {
                     "part_number": "CT200657",
                     "color": "M",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "8000",
                     "region_zone": "ASIA",
                     "metered_sold": ""
@@ -1165,7 +1165,7 @@
                 {
                     "part_number": "CT200658",
                     "color": "Y",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "8000",
                     "region_zone": "ASIA",
                     "metered_sold": ""
@@ -1173,7 +1173,7 @@
                 {
                     "part_number": "CT350394",
                     "color": "Y",
-                    "consumable_type": "",
+                    "consumable_type": "drum",
                     "yield": "35000",
                     "region_zone": "WW",
                     "metered_sold": ""
@@ -1188,7 +1188,7 @@
                 {
                     "part_number": "CT200649/50/51/52",
                     "color": "FC-COL",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "4000",
                     "region_zone": "ASIA",
                     "metered_sold": ""
@@ -1196,7 +1196,7 @@
                 {
                     "part_number": "CT350390",
                     "color": "FC-COL",
-                    "consumable_type": "",
+                    "consumable_type": "drum",
                     "yield": "10500",
                     "region_zone": "ASIA",
                     "metered_sold": ""
@@ -1211,7 +1211,7 @@
                 {
                     "part_number": "CT201587",
                     "color": "C",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "34000",
                     "region_zone": "AP",
                     "metered_sold": ""
@@ -1219,7 +1219,7 @@
                 {
                     "part_number": "CT201586",
                     "color": "K",
-                    "consumable_type": "",
+                    "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "AP",
                     "metered_sold": ""
@@ -8047,7 +8047,7 @@
             "consumables": [
                 {
                     "part_number": "C930H2CG",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "36000",
                     "region_zone": "",
@@ -8055,7 +8055,7 @@
                 },
                 {
                     "part_number": "C930H2KG",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "36000",
                     "region_zone": "",
@@ -8063,7 +8063,7 @@
                 },
                 {
                     "part_number": "C930H2MG",
-                    "color": "",
+                    "color": "M",
                     "consumable_type": "toner",
                     "yield": "24000",
                     "region_zone": "",
@@ -8071,7 +8071,7 @@
                 },
                 {
                     "part_number": "C930H2YG",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "24000",
                     "region_zone": "",
@@ -8094,7 +8094,7 @@
                 },
                 {
                     "part_number": "W84020H",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "",
@@ -8117,7 +8117,7 @@
                 },
                 {
                     "part_number": "X850H21G",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "35000",
                     "region_zone": "",
@@ -8132,7 +8132,7 @@
             "consumables": [
                 {
                     "part_number": "X945X2CG",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "36000",
                     "region_zone": "",
@@ -8140,7 +8140,7 @@
                 },
                 {
                     "part_number": "X945X2KG",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "36000",
                     "region_zone": "",
@@ -8148,7 +8148,7 @@
                 },
                 {
                     "part_number": "X945X2MG",
-                    "color": "",
+                    "color": "M",
                     "consumable_type": "toner",
                     "yield": "22000",
                     "region_zone": "",
@@ -8156,7 +8156,7 @@
                 },
                 {
                     "part_number": "X945X2YG",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "22000",
                     "region_zone": "",
@@ -8316,7 +8316,7 @@
                 },
                 {
                     "part_number": "43861",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "33000",
                     "region_zone": "",
@@ -8331,7 +8331,7 @@
             "consumables": [
                 {
                     "part_number": "106R01413",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "20000",
                     "region_zone": "",
@@ -8362,7 +8362,7 @@
                 },
                 {
                     "part_number": "106R01304",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "",
@@ -8370,7 +8370,7 @@
                 },
                 {
                     "part_number": "106R01305",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "",
@@ -8393,7 +8393,7 @@
                 },
                 {
                     "part_number": "006R01267",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "5000",
                     "region_zone": "",
@@ -8401,7 +8401,7 @@
                 },
                 {
                     "part_number": "006R01268",
-                    "color": "",
+                    "color": "M",
                     "consumable_type": "toner",
                     "yield": "5000",
                     "region_zone": "",
@@ -8409,7 +8409,7 @@
                 },
                 {
                     "part_number": "006R01269",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "24300",
                     "region_zone": "",
@@ -8417,7 +8417,7 @@
                 },
                 {
                     "part_number": "006R01271",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "5000",
                     "region_zone": "",
@@ -8425,7 +8425,7 @@
                 },
                 {
                     "part_number": "006R01272",
-                    "color": "",
+                    "color": "M",
                     "consumable_type": "toner",
                     "yield": "5000",
                     "region_zone": "",
@@ -8433,7 +8433,7 @@
                 },
                 {
                     "part_number": "006R01273",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "24300",
                     "region_zone": "",
@@ -8441,7 +8441,7 @@
                 },
                 {
                     "part_number": "006R01318",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "24300",
                     "region_zone": "",
@@ -8449,7 +8449,7 @@
                 },
                 {
                     "part_number": "006R01319",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "24300",
                     "region_zone": "",
@@ -8464,7 +8464,7 @@
             "consumables": [
                 {
                     "part_number": "006R01403",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "",
@@ -8472,7 +8472,7 @@
                 },
                 {
                     "part_number": "006R01404",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "",
@@ -8480,7 +8480,7 @@
                 },
                 {
                     "part_number": "006R01405",
-                    "color": "",
+                    "color": "M",
                     "consumable_type": "toner",
                     "yield": "34000",
                     "region_zone": "",
@@ -8488,7 +8488,7 @@
                 },
                 {
                     "part_number": "006R01406",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "34000",
                     "region_zone": "",
@@ -8503,7 +8503,7 @@
             "consumables": [
                 {
                     "part_number": "006R01179",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "11000",
                     "region_zone": "",
@@ -8533,7 +8533,7 @@
             "consumables": [
                 {
                     "part_number": "006R01182",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "",
@@ -8541,7 +8541,7 @@
                 },
                 {
                     "part_number": "006R01184",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "",
@@ -8750,7 +8750,7 @@
                 },
                 {
                     "part_number": "006R01583",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -9633,7 +9633,7 @@
                 },
                 {
                     "part_number": "006R01668",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -17450,7 +17450,7 @@
             "consumables": [
                 {
                     "part_number": "006R01771",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -17543,7 +17543,7 @@
             "consumables": [
                 {
                     "part_number": "106R01047",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -17558,7 +17558,7 @@
             "consumables": [
                 {
                     "part_number": "106R02180",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -17573,7 +17573,7 @@
             "consumables": [
                 {
                     "part_number": "106R01159",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -17588,7 +17588,7 @@
             "consumables": [
                 {
                     "part_number": "109R00747",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -17663,7 +17663,7 @@
             "consumables": [
                 {
                     "part_number": "113R00668",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -17678,7 +17678,7 @@
             "consumables": [
                 {
                     "part_number": "106R01294",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -17738,7 +17738,7 @@
             "consumables": [
                 {
                     "part_number": "106R00684",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -17829,7 +17829,7 @@
             "consumables": [
                 {
                     "part_number": "106R01454",
-                    "color": "",
+                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -18467,7 +18467,7 @@
             "consumables": [
                 {
                     "part_number": "006R01818",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -19122,7 +19122,7 @@
             "consumables": [
                 {
                     "part_number": "106R04037",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -19249,21 +19249,6 @@
             ]
         },
         {
-            "model": "AltaLink C8000 Series, WorkCentre 7400, 7500, 7800, 7800i Series, 7970/7970i, EC7836/EC7856",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "008R13061",
-                    "color": "",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
             "model": "WorkCentre 3215",
             "iot_codename": "",
             "chip_type": "",
@@ -19324,7 +19309,7 @@
             "consumables": [
                 {
                     "part_number": "006R01159",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -19339,7 +19324,7 @@
             "consumables": [
                 {
                     "part_number": "006R01552",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -19354,7 +19339,7 @@
             "consumables": [
                 {
                     "part_number": "006R01605",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -19619,7 +19604,7 @@
             "consumables": [
                 {
                     "part_number": "006R01318",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -20362,7 +20347,7 @@
             "consumables": [
                 {
                     "part_number": "006R04686",
-                    "color": "",
+                    "color": "C",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -20512,7 +20497,7 @@
             "consumables": [
                 {
                     "part_number": "006R01561",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -20527,7 +20512,7 @@
             "consumables": [
                 {
                     "part_number": "006R05313",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -20535,7 +20520,7 @@
                 },
                 {
                     "part_number": "006R05312",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -20543,7 +20528,7 @@
                 },
                 {
                     "part_number": "006R05311",
-                    "color": "",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
