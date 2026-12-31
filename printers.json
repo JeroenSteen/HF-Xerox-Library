@@ -7,7 +7,7 @@
             "consumables": [
                 {
                     "part_number": "013R00646",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "81000",
                     "region_zone": "",
@@ -30,7 +30,7 @@
             "consumables": [
                 {
                     "part_number": "CT350574",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "352000",
                     "region_zone": "",
@@ -45,7 +45,7 @@
             "consumables": [
                 {
                     "part_number": "CT350285",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "40000",
                     "region_zone": "",
@@ -53,7 +53,7 @@
                 },
                 {
                     "part_number": "CTI50285",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "",
                     "region_zone": "",
@@ -76,7 +76,7 @@
             "consumables": [
                 {
                     "part_number": "CT350299/CT350769",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "40000",
                     "region_zone": "",
@@ -91,7 +91,7 @@
             "consumables": [
                 {
                     "part_number": "013R00602",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "50000",
                     "region_zone": "",
@@ -99,7 +99,7 @@
                 },
                 {
                     "part_number": "013R00603",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "115000",
                     "region_zone": "",
@@ -231,7 +231,7 @@
             "consumables": [
                 {
                     "part_number": "CT350413",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "85500",
                     "region_zone": "",
@@ -239,7 +239,7 @@
                 },
                 {
                     "part_number": "CT50413",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "",
                     "region_zone": "",
@@ -301,7 +301,7 @@
             "consumables": [
                 {
                     "part_number": "CT350361",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "231000",
                     "region_zone": "",
@@ -309,7 +309,7 @@
                 },
                 {
                     "part_number": "CT350362",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "100000",
                     "region_zone": "",
@@ -395,7 +395,7 @@
             "consumables": [
                 {
                     "part_number": "CT350587",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "420000",
                     "region_zone": "",
@@ -418,7 +418,7 @@
             "consumables": [
                 {
                     "part_number": "CT350489",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "35000",
                     "region_zone": "",
@@ -487,7 +487,7 @@
             "consumables": [
                 {
                     "part_number": "CT350737",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "22100",
                     "region_zone": "",
@@ -502,7 +502,7 @@
             "consumables": [
                 {
                     "part_number": "CT350867",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "238000",
                     "region_zone": "",
@@ -510,7 +510,7 @@
                 },
                 {
                     "part_number": "CT350868",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "115000",
                     "region_zone": "",
@@ -804,7 +804,7 @@
             "consumables": [
                 {
                     "part_number": "330-3111",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "60000",
                     "region_zone": "",
@@ -827,7 +827,7 @@
             "consumables": [
                 {
                     "part_number": "CT350777",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "",
                     "region_zone": "",
@@ -835,7 +835,7 @@
                 },
                 {
                     "part_number": "CT350778",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "",
                     "region_zone": "",
@@ -8086,7 +8086,7 @@
             "consumables": [
                 {
                     "part_number": "W84030H",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "60000",
                     "region_zone": "",
@@ -8109,7 +8109,7 @@
             "consumables": [
                 {
                     "part_number": "X850H22G",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "60000",
                     "region_zone": "",
@@ -8308,7 +8308,7 @@
             "consumables": [
                 {
                     "part_number": "43862",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "60000",
                     "region_zone": "",
@@ -8346,7 +8346,7 @@
             "consumables": [
                 {
                     "part_number": "101R00434",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "50000",
                     "region_zone": "",
@@ -8354,7 +8354,7 @@
                 },
                 {
                     "part_number": "101R00435",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "50000",
                     "region_zone": "",
@@ -8385,7 +8385,7 @@
             "consumables": [
                 {
                     "part_number": "013R00636(CT350580)",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "50000",
                     "region_zone": "",
@@ -8518,7 +8518,7 @@
             "consumables": [
                 {
                     "part_number": "013R00589",
-                    "color": "",
+                    "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "60000",
                     "region_zone": "",
