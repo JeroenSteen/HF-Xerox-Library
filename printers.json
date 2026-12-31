@@ -1,7 +1,7 @@
 {
     "printer_models": [
         {
-            "model": "4110, 4112/4127, 4590, 4595",
+            "model": "Xerox WorkCentre 4110/4112/4127/4590/4595",
             "iot_codename": "FuhjinXC",
             "chip_type": "HFD1",
             "consumables": [
@@ -14,11 +14,27 @@
                     "metered_sold": ""
                 },
                 {
+                    "part_number": "006R01583",
+                    "color": "K",
+                    "consumable_type": "toner",
+                    "yield": "72000",
+                    "region_zone": "NA/W.EU",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "013R00653/646",
+                    "color": "MONO",
+                    "consumable_type": "drum",
+                    "yield": "600000",
+                    "region_zone": "NA/W.EU",
+                    "metered_sold": ""
+                },
+                {
                     "part_number": "006R01237",
                     "color": "K",
                     "consumable_type": "toner",
-                    "yield": "75000",
-                    "region_zone": "",
+                    "yield": "81000",
+                    "region_zone": "USA",
                     "metered_sold": ""
                 }
             ]
@@ -108,84 +124,6 @@
             ]
         },
         {
-            "model": "DC-240/242/250/252/260, WC-7655/7665/7675",
-            "iot_codename": "",
-            "chip_type": "HFD1",
-            "consumables": [
-                {
-                    "part_number": "006R01219",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "30000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01220",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "34000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01221",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "34000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01222",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "30000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "DC-240/250/242/252/260, WC-7655/7665/7675/7755/7765/7775",
-            "iot_codename": "",
-            "chip_type": "HFD1",
-            "consumables": [
-                {
-                    "part_number": "006R01223",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "30000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01224",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "34000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01225",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "34000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01226",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "30000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
             "model": "DC-242/252/260",
             "iot_codename": "Einst2XC",
             "chip_type": "HFD1",
@@ -256,45 +194,6 @@
             ]
         },
         {
-            "model": "DC-5000",
-            "iot_codename": "",
-            "chip_type": "HFD1",
-            "consumables": [
-                {
-                    "part_number": "006R01247",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "22500",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01248",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "22500",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01249",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "37500",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01250",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "37500",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
             "model": "DC-5065/5065II/6075II, DocuCenter C5540i/6550i/7550i, DocuCenter II C5400/6500/7500, DocuCenter III C5500/6500/7600, ApeosPort C5540/6550/7550, AP-II C5400/6500/7500, AP-III C5500/6500/7600",
             "iot_codename": "",
             "chip_type": "HFD1",
@@ -344,45 +243,6 @@
                     "color": "Y",
                     "consumable_type": "toner",
                     "yield": "25000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "DC-7000/8000",
-            "iot_codename": "",
-            "chip_type": "HFD1",
-            "consumables": [
-                {
-                    "part_number": "006R01199",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "25000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01200",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "25000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01201",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "39000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01202",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "39000",
                     "region_zone": "",
                     "metered_sold": ""
                 }
@@ -794,6 +654,118 @@
                     "yield": "34000",
                     "region_zone": "WW",
                     "metered_sold": "metered"
+                },
+                {
+                    "part_number": "006R01735",
+                    "color": "C",
+                    "consumable_type": "toner",
+                    "yield": "34000",
+                    "region_zone": "NA/W.EU",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01734",
+                    "color": "K",
+                    "consumable_type": "toner",
+                    "yield": "30000",
+                    "region_zone": "NA/W.EU",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01736",
+                    "color": "M",
+                    "consumable_type": "toner",
+                    "yield": "32000",
+                    "region_zone": "NA/W.EU",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01737",
+                    "color": "Y",
+                    "consumable_type": "toner",
+                    "yield": "34000",
+                    "region_zone": "NA/W.EU",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01739",
+                    "color": "C",
+                    "consumable_type": "toner",
+                    "yield": "34000",
+                    "region_zone": "SA/E.EU",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01738",
+                    "color": "K",
+                    "consumable_type": "toner",
+                    "yield": "30000",
+                    "region_zone": "SA/E.EU",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01740",
+                    "color": "M",
+                    "consumable_type": "toner",
+                    "yield": "32000",
+                    "region_zone": "SA/E.EU",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01741",
+                    "color": "Y",
+                    "consumable_type": "toner",
+                    "yield": "34000",
+                    "region_zone": "SA/E.EU",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01735",
+                    "color": "C",
+                    "consumable_type": "toner",
+                    "yield": "",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01736",
+                    "color": "M",
+                    "consumable_type": "toner",
+                    "yield": "",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01803",
+                    "color": "W",
+                    "consumable_type": "toner",
+                    "yield": "",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01802",
+                    "color": "GD",
+                    "consumable_type": "toner",
+                    "yield": "",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01804",
+                    "color": "SV",
+                    "consumable_type": "toner",
+                    "yield": "",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01805",
+                    "color": "T",
+                    "consumable_type": "toner",
+                    "yield": "",
+                    "region_zone": "",
+                    "metered_sold": ""
                 }
             ]
         },
@@ -870,116 +842,6 @@
                     "color": "Y",
                     "consumable_type": "toner",
                     "yield": "17500",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "Digital Color Press 700/700i",
-            "iot_codename": "PinotXC",
-            "chip_type": "HFD1",
-            "consumables": [
-                {
-                    "part_number": "006R01379",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "20000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01380",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "20000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01381",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "22000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01382",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "22000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01383",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "20000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01384",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "20000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01385",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "22000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01386",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "22000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "DocuColor 240/242/250/252/260, Xerox WorkCentre 7655/7665/7675/7755/7765/7775 (Color)",
-            "iot_codename": "Einst eXC",
-            "chip_type": "HFD1",
-            "consumables": [
-                {
-                    "part_number": "006R01449",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "30000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01452",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "30000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01451",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "34000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01450",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "34000",
                     "region_zone": "",
                     "metered_sold": ""
                 }
@@ -1676,8 +1538,8 @@
         },
         {
             "model": "Fuji Xerox 700i/700 Digital Color Press /Color C75 Press/J75 Press",
-            "iot_codename": "",
-            "chip_type": "",
+            "iot_codename": "PinotXC",
+            "chip_type": "HFD1",
             "consumables": [
                 {
                     "part_number": "CT350778",
@@ -1856,14 +1718,6 @@
                     "metered_sold": ""
                 },
                 {
-                    "part_number": "006R01379",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "20000",
-                    "region_zone": "SA/E.EU",
-                    "metered_sold": ""
-                },
-                {
                     "part_number": "006R01381",
                     "color": "M",
                     "consumable_type": "toner",
@@ -1877,6 +1731,14 @@
                     "consumable_type": "toner",
                     "yield": "22000",
                     "region_zone": "SA/E.EU",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01379",
+                    "color": "K",
+                    "consumable_type": "toner",
+                    "yield": "20000",
+                    "region_zone": "",
                     "metered_sold": ""
                 }
             ]
@@ -4928,7 +4790,7 @@
             ]
         },
         {
-            "model": "Fuji Xerox DocuPrint CM118w/CM228fw/CP228w,CP118w/CP119w, DocuPrint CM115w/225w,CP115w/116w/225W, Fuji Xerox DocuPrint CP105/205/215/CM205",
+            "model": "Fuji Xerox DocuPrint CM118w/CM228fw/CP228w,CP118w/CP119w, DocuPrint CM115w/225w,CP115w/116w/225W, Fuji Xerox DocuPrint CP105/205/215/CM205, Fuji Xerox DocuPrint P205f/205fw/205b/M205b/P215b/M215b/M215ab/M215f",
             "iot_codename": "",
             "chip_type": "",
             "consumables": [
@@ -4955,14 +4817,7 @@
                     "yield": "1400",
                     "region_zone": "ASIA",
                     "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "Fuji Xerox DocuPrint CM118w/CM228fw/CP228w,CP118w/CP119w, DocuPrint CM115w/225w,CP115w/116w/225W, Fuji Xerox DocuPrint CP105/205/215/CM205, Fuji Xerox DocuPrint P205f/205fw/205b/M205b/P215b/M215b/M215ab/M215f",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
+                },
                 {
                     "part_number": "106R03894",
                     "color": "Y",
@@ -7809,22 +7664,6 @@
                     "metered_sold": ""
                 },
                 {
-                    "part_number": "CT202921",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "1600",
-                    "region_zone": "CHN",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "CT202920",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "1600",
-                    "region_zone": "CHN",
-                    "metered_sold": ""
-                },
-                {
                     "part_number": "CT202920",
                     "color": "K",
                     "consumable_type": "toner",
@@ -7835,22 +7674,6 @@
                 {
                     "part_number": "CT202922",
                     "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "1600",
-                    "region_zone": "CHN",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "CT202922",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "1600",
-                    "region_zone": "CHN",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "CT202923",
-                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "1600",
                     "region_zone": "CHN",
@@ -8379,139 +8202,6 @@
             ]
         },
         {
-            "model": "WC-7132/7232/7242",
-            "iot_codename": "VarennXC",
-            "chip_type": "HFD1",
-            "consumables": [
-                {
-                    "part_number": "013R00636(CT350580)",
-                    "color": "DRUM",
-                    "consumable_type": "drum",
-                    "yield": "50000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01267",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "5000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01268",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "5000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01269",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "24300",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01271",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "5000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01272",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "5000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01273",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "24300",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01318",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "24300",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01319",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "24300",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "WC-7755/7765/7775",
-            "iot_codename": "",
-            "chip_type": "HFD1",
-            "consumables": [
-                {
-                    "part_number": "006R01403",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "30000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01404",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "30000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01405",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "34000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01406",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "34000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "WC-M118",
-            "iot_codename": "ChihiXC",
-            "chip_type": "HFD1",
-            "consumables": [
-                {
-                    "part_number": "006R01179",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "11000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
             "model": "WC-M118/123/128/133",
             "iot_codename": "SheetaXC",
             "chip_type": "HFD1",
@@ -8521,29 +8211,6 @@
                     "color": "DRUM",
                     "consumable_type": "drum",
                     "yield": "60000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "WC-M123/128/133",
-            "iot_codename": "SheetaXC",
-            "chip_type": "HFD1",
-            "consumables": [
-                {
-                    "part_number": "006R01182",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "30000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01184",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "30000",
                     "region_zone": "",
                     "metered_sold": ""
                 }
@@ -8715,45 +8382,6 @@
                     "consumable_type": "drum",
                     "yield": "32000",
                     "region_zone": "WW",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "Xerox 4110/4112/4127/4590/4595",
-            "iot_codename": "FuhjinXC",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "006R01583",
-                    "color": "MONO",
-                    "consumable_type": "toner",
-                    "yield": "72000",
-                    "region_zone": "NA/W.EU",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "013R00653/646",
-                    "color": "MONO",
-                    "consumable_type": "drum",
-                    "yield": "600000",
-                    "region_zone": "NA/W.EU",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01237",
-                    "color": "MONO",
-                    "consumable_type": "toner",
-                    "yield": "81000",
-                    "region_zone": "USA",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01583",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
                     "metered_sold": ""
                 }
             ]
@@ -9298,21 +8926,6 @@
             ]
         },
         {
-            "model": "Xerox CC/WC C/M 118/123/128/133 (Mono)",
-            "iot_codename": "ChihiXC",
-            "chip_type": "HFD1",
-            "consumables": [
-                {
-                    "part_number": "006R01182",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "30000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
             "model": "Xerox Color 550/560/570",
             "iot_codename": "",
             "chip_type": "",
@@ -9400,14 +9013,6 @@
                 {
                     "part_number": "006R01528",
                     "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01525",
-                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -9625,18 +9230,10 @@
                 },
                 {
                     "part_number": "006R01668",
-                    "color": "MONO",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "500000",
                     "region_zone": "EUR",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01668",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
                     "metered_sold": ""
                 }
             ]
@@ -9676,60 +9273,6 @@
                     "consumable_type": "drum",
                     "yield": "500000",
                     "region_zone": "USA",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "Xerox DC 700, Digital Colorpress 700/770/C75/J75 (Color)",
-            "iot_codename": "PinotXC",
-            "chip_type": "HFD1",
-            "consumables": [
-                {
-                    "part_number": "006R01375",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "20000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01376",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "20000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01377",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "22000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01378",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "22000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "Xerox DP 4590, WC Pro 4110/4112/4127/4590/4595 (Mono)",
-            "iot_codename": "FuhjinXC",
-            "chip_type": "HFD1",
-            "consumables": [
-                {
-                    "part_number": "006R01583",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
                     "metered_sold": ""
                 }
             ]
@@ -9860,7 +9403,7 @@
         },
         {
             "model": "Xerox DocuColor 240/242/250/252/260 WorkCentre 7655//7665/7675/7755/7765/7775",
-            "iot_codename": "",
+            "iot_codename": "Einst eXC",
             "chip_type": "",
             "consumables": [
                 {
@@ -11187,6 +10730,38 @@
             "iot_codename": "ShankPXC",
             "chip_type": "",
             "consumables": [
+                {
+                    "part_number": "106R03473",
+                    "color": "C",
+                    "consumable_type": "toner",
+                    "yield": "",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "106R03474",
+                    "color": "M",
+                    "consumable_type": "toner",
+                    "yield": "",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "106R03475",
+                    "color": "Y",
+                    "consumable_type": "toner",
+                    "yield": "",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "106R03476",
+                    "color": "K",
+                    "consumable_type": "toner",
+                    "yield": "",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
                 {
                     "part_number": "106R03477",
                     "color": "C",
@@ -13341,134 +12916,7 @@
             "iot_codename": "",
             "chip_type": "",
             "consumables": [
-                {
-                    "part_number": "006R01735",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "34000",
-                    "region_zone": "NA/W.EU",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01734",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "30000",
-                    "region_zone": "NA/W.EU",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01736",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "32000",
-                    "region_zone": "NA/W.EU",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01737",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "34000",
-                    "region_zone": "NA/W.EU",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01739",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "34000",
-                    "region_zone": "SA/E.EU",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01738",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "30000",
-                    "region_zone": "SA/E.EU",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01740",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "32000",
-                    "region_zone": "SA/E.EU",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01741",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "34000",
-                    "region_zone": "SA/E.EU",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01735",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01736",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01737",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01734",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01803",
-                    "color": "W",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01802",
-                    "color": "GD",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01804",
-                    "color": "SV",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01805",
-                    "color": "T",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
+                
             ]
         },
         {
@@ -15753,77 +15201,6 @@
             ]
         },
         {
-            "model": "Xerox WC 7132/7232/7242 (Color)",
-            "iot_codename": "VarennXC",
-            "chip_type": "HFD1",
-            "consumables": [
-                {
-                    "part_number": "006R01317",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "24300",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "6R1317",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01265",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "24300",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "6R1265",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01264",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "5000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "6R1264",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01263",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "5000",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "6R1263",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
             "model": "Xerox WC Pro 265/275. WC5665/5675/5687/5765/5775/5790,5485/5855",
             "iot_codename": "",
             "chip_type": "",
@@ -16802,7 +16179,7 @@
             ]
         },
         {
-            "model": "Xerox WorkCentre 7120/7125/7220/7225",
+            "model": "Xerox WorkCentre 7120/7125, 7220/7225, 7220i/7225i",
             "iot_codename": "Rookie",
             "chip_type": "DUAL",
             "consumables": [
@@ -17044,6 +16421,94 @@
                     "yield": "8000",
                     "region_zone": "W.EU",
                     "metered_sold": ""
+                },
+                {
+                    "part_number": "013R00636(CT350580)",
+                    "color": "DRUM",
+                    "consumable_type": "drum",
+                    "yield": "50000",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01267",
+                    "color": "Y",
+                    "consumable_type": "toner",
+                    "yield": "5000",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01268",
+                    "color": "M",
+                    "consumable_type": "toner",
+                    "yield": "5000",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01271",
+                    "color": "Y",
+                    "consumable_type": "toner",
+                    "yield": "5000",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01273",
+                    "color": "C",
+                    "consumable_type": "toner",
+                    "yield": "24300",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01319",
+                    "color": "K",
+                    "consumable_type": "toner",
+                    "yield": "24300",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "006R01317",
+                    "color": "K",
+                    "consumable_type": "toner",
+                    "yield": "24300",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "6R1317",
+                    "color": "K",
+                    "consumable_type": "toner",
+                    "yield": "",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "6R1265",
+                    "color": "C",
+                    "consumable_type": "toner",
+                    "yield": "",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "6R1264",
+                    "color": "M",
+                    "consumable_type": "toner",
+                    "yield": "",
+                    "region_zone": "",
+                    "metered_sold": ""
+                },
+                {
+                    "part_number": "6R1263",
+                    "color": "Y",
+                    "consumable_type": "toner",
+                    "yield": "",
+                    "region_zone": "",
+                    "metered_sold": ""
                 }
             ]
         },
@@ -17159,7 +16624,7 @@
             ]
         },
         {
-            "model": "Xerox WorkCentre 7525/7530/7535/7545/7556/7825/7830/7835/7845/7855/7970",
+            "model": "Xerox WorkCentre 7525/7530/7535/7545/7556/7825 7830/7835/7845/7855/7970 7830i/7835i/7845i/7855i EC7836/EC7856",
             "iot_codename": "Kisyu",
             "chip_type": "DUAL",
             "consumables": [
@@ -17279,7 +16744,7 @@
         {
             "model": "Xerox WorkCentre M118 /118i",
             "iot_codename": "ChihiXC",
-            "chip_type": "",
+            "chip_type": "HFD1",
             "consumables": [
                 {
                     "part_number": "006R01179",
@@ -17309,11 +16774,11 @@
         {
             "model": "Xerox WorkCentre M123/128/C123/128/M123/128/C133/M133/WCP133",
             "iot_codename": "SheetaXC",
-            "chip_type": "",
+            "chip_type": "HFD1",
             "consumables": [
                 {
                     "part_number": "006R01182",
-                    "color": "MONO",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "EUR",
@@ -17321,7 +16786,7 @@
                 },
                 {
                     "part_number": "006R01184",
-                    "color": "MONO",
+                    "color": "K",
                     "consumable_type": "toner",
                     "yield": "30000",
                     "region_zone": "EXP",
@@ -18057,85 +17522,6 @@
             ]
         },
         {
-            "model": "Phaser 6510/WorkCentre 6515",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "106R03690",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "106R03691",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "106R03692",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "106R03480",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "106R03480",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "106R03473",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "106R03474",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "106R03475",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "106R03476",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
             "model": "Phaser 6600",
             "iot_codename": "",
             "chip_type": "",
@@ -18359,45 +17745,6 @@
                 },
                 {
                     "part_number": "106R01163",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "Phaser 7800",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "106R01567",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "106R01568",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "106R01569",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "106R01569",
                     "color": "K",
                     "consumable_type": "toner",
                     "yield": "",
@@ -19303,21 +18650,6 @@
             "consumables": []
         },
         {
-            "model": "WorkCentre 5325/5330/5335",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "006R01159",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
             "model": "WorkCentre 5865/5875/5890, 5865i/5875i/5890i",
             "iot_codename": "",
             "chip_type": "",
@@ -19559,394 +18891,6 @@
                 {
                     "part_number": "106R02747",
                     "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "WorkCentre 7120/7125",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "006R01460",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01459",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01458",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "WorkCentre 7132/7232/7242",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "006R01318",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "WorkCentre 7220/7225",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "006R01460",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01459",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01458",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "WorkCentre 7220i/7225i",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "006R01460",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01459",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01458",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "WorkCentre 7425/7428/7435",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "006R01396",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01395",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "WorkCentre 7525/7530/7535/7545/7556",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "006R01516",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01515",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01514",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01513",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "WorkCentre 7830/7835/7845/7855",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "006R01516",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01515",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01514",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01513",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "WorkCentre 7830i/7835i/7845i/7855i",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "006R01516",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01515",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01514",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01513",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "WorkCentre 7970",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "006R01516",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01515",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01514",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01513",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "WorkCentre 7970i",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "006R01516",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01515",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01514",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01513",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "WorkCentre EC7836/EC7856",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "006R01516",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01515",
-                    "color": "M",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01514",
-                    "color": "Y",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01513",
-                    "color": "K",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                }
-            ]
-        },
-        {
-            "model": "Xerox 700/700i",
-            "iot_codename": "",
-            "chip_type": "",
-            "consumables": [
-                {
-                    "part_number": "006R01384",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
-                {
-                    "part_number": "006R01386",
-                    "color": "Y",
                     "consumable_type": "toner",
                     "yield": "",
                     "region_zone": "",
@@ -20345,14 +19289,6 @@
             "iot_codename": "",
             "chip_type": "",
             "consumables": [
-                {
-                    "part_number": "006R04686",
-                    "color": "C",
-                    "consumable_type": "toner",
-                    "yield": "",
-                    "region_zone": "",
-                    "metered_sold": ""
-                },
                 {
                     "part_number": "006R04686",
                     "color": "C",
