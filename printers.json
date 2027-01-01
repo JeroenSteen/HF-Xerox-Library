@@ -443,6 +443,21 @@
       ]
     },
     {
+      "model": "Xerox WorkCentre M118 /118i/123/128/C123/128/M123/128/C133/M133/WCP133",
+      "iot_codename": "ChihiXC",
+      "chip_type": "DUAL",
+      "consumables": [
+        {
+          "part_number": "013R00589",
+          "color": "MONO",
+          "consumable_type": "drum",
+          "yield": "60000",
+          "region_zone": "EXP/EUR",
+          "metered_sold": ""
+        }
+      ]
+    },
+    {
       "model": "DC-116000/17000, AP-116000/17000",
       "iot_codename": "",
       "chip_type": "HFD1",
@@ -1920,6 +1935,44 @@
           "consumable_type": "toner",
           "yield": "30000",
           "region_zone": "EXP",
+          "metered_sold": ""
+        }
+      ]
+    },
+    {
+      "model": "Xerox WorkCentre PE220",
+      "iot_codename": "",
+      "chip_type": "OX3200",
+      "consumables": [
+        {
+          "part_number": "013R00621",
+          "color": "MONO",
+          "consumable_type": "drum",
+          "yield": "3000",
+          "region_zone": "WW",
+          "metered_sold": ""
+        }
+      ]
+    },
+    {
+      "model": "Xerox WorkCentre PE120",
+      "iot_codename": "",
+      "chip_type": "SCX-4XXX",
+      "consumables": [
+        {
+          "part_number": "013R00601",
+          "color": "MONO",
+          "consumable_type": "drum",
+          "yield": "3500",
+          "region_zone": "WW",
+          "metered_sold": ""
+        },
+        {
+          "part_number": "013R00606",
+          "color": "MONO",
+          "consumable_type": "drum",
+          "yield": "5000",
+          "region_zone": "WW",
           "metered_sold": ""
         }
       ]
@@ -19091,21 +19144,6 @@
       ]
     },
     {
-      "model": "Xerox WorkCentre M118 /118i/123/128/C123/128/M123/128/C133/M133/WCP133",
-      "iot_codename": "ChihiXC",
-      "chip_type": "",
-      "consumables": [
-        {
-          "part_number": "013R00589",
-          "color": "MONO",
-          "consumable_type": "drum",
-          "yield": "60000",
-          "region_zone": "EXP/EUR",
-          "metered_sold": ""
-        }
-      ]
-    },
-    {
       "model": "Xerox WorkCentre M20/20i/C20",
       "iot_codename": "",
       "chip_type": "",
@@ -19130,44 +19168,6 @@
           "color": "FC-COL",
           "consumable_type": "drum",
           "yield": "25000",
-          "region_zone": "WW",
-          "metered_sold": ""
-        }
-      ]
-    },
-    {
-      "model": "Xerox WorkCentre PE120",
-      "iot_codename": "",
-      "chip_type": "",
-      "consumables": [
-        {
-          "part_number": "013R00601",
-          "color": "MONO",
-          "consumable_type": "drum",
-          "yield": "3500",
-          "region_zone": "WW",
-          "metered_sold": ""
-        },
-        {
-          "part_number": "013R00606",
-          "color": "MONO",
-          "consumable_type": "drum",
-          "yield": "5000",
-          "region_zone": "WW",
-          "metered_sold": ""
-        }
-      ]
-    },
-    {
-      "model": "Xerox WorkCentre PE220",
-      "iot_codename": "",
-      "chip_type": "",
-      "consumables": [
-        {
-          "part_number": "013R00621",
-          "color": "MONO",
-          "consumable_type": "drum",
-          "yield": "3000",
           "region_zone": "WW",
           "metered_sold": ""
         }
