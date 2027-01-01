@@ -130,7 +130,7 @@ Edit `xerox_data.json` directly, ensuring proper JSON formatting.
 ## Sorting Data
 
 ```
-python json_sorter.py xerox_data.json xerox_data_output.json --keys printer_model region_zone metered_sold consumable_type color
+python json_sorter.py printers.json printers_output.json --keys chip_type model --nested-keys "consumables:consumable_type,metered_sold,region_zone,color,yield" --missing-key last --numeric
 ```
 
 ## Use Cases
