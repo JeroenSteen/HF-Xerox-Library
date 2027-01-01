@@ -2440,7 +2440,7 @@
           "color": "FC-COL",
           "consumable_type": "drum",
           "yield": "91000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -2448,7 +2448,7 @@
           "color": "C",
           "consumable_type": "toner",
           "yield": "15000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -2456,7 +2456,7 @@
           "color": "K",
           "consumable_type": "toner",
           "yield": "26000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -2464,7 +2464,7 @@
           "color": "M",
           "consumable_type": "toner",
           "yield": "15000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -2472,7 +2472,7 @@
           "color": "Y",
           "consumable_type": "toner",
           "yield": "15000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         }
       ]
@@ -2799,7 +2799,7 @@
           "color": "MONO",
           "consumable_type": "drum",
           "yield": "80000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -2807,7 +2807,7 @@
           "color": "MONO",
           "consumable_type": "toner",
           "yield": "25000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         }
       ]
@@ -3716,7 +3716,7 @@
           "color": "MONO",
           "consumable_type": "drum",
           "yield": "60000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -3724,7 +3724,7 @@
           "color": "MONO",
           "consumable_type": "toner",
           "yield": "9000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         }
       ]
@@ -3762,7 +3762,7 @@
           "color": "COL",
           "consumable_type": "drum",
           "yield": "100000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -3770,7 +3770,7 @@
           "color": "K",
           "consumable_type": "drum",
           "yield": "231000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -3794,7 +3794,7 @@
           "color": "C",
           "consumable_type": "toner",
           "yield": "25000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -3802,7 +3802,7 @@
           "color": "K",
           "consumable_type": "toner",
           "yield": "25000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -3810,7 +3810,7 @@
           "color": "M",
           "consumable_type": "toner",
           "yield": "25000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -3818,7 +3818,7 @@
           "color": "Y",
           "consumable_type": "toner",
           "yield": "25000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -3880,7 +3880,7 @@
           "color": "MONO",
           "consumable_type": "drum",
           "yield": "52000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -3888,7 +3888,7 @@
           "color": "MONO",
           "consumable_type": "toner",
           "yield": "9000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         }
       ]
@@ -3903,7 +3903,7 @@
           "color": "MONO",
           "consumable_type": "drum",
           "yield": "55000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -3919,7 +3919,7 @@
           "color": "MONO",
           "consumable_type": "toner",
           "yield": "25000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4168,7 +4168,7 @@
           "color": "MONO",
           "consumable_type": "drum",
           "yield": "60000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4176,7 +4176,7 @@
           "color": "MONO",
           "consumable_type": "toner",
           "yield": "25000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         }
       ]
@@ -4245,7 +4245,7 @@
           "color": "MONO",
           "consumable_type": "drum",
           "yield": "352000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4253,7 +4253,7 @@
           "color": "MONO",
           "consumable_type": "drum",
           "yield": "352000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4277,7 +4277,7 @@
           "color": "MONO",
           "consumable_type": "toner",
           "yield": "76000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         }
       ]
@@ -4315,7 +4315,7 @@
           "color": "MONO",
           "consumable_type": "drum",
           "yield": "387000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4331,7 +4331,7 @@
           "color": "MONO",
           "consumable_type": "toner",
           "yield": "76000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4362,7 +4362,7 @@
           "color": "C",
           "consumable_type": "drum",
           "yield": "53700",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4370,7 +4370,7 @@
           "color": "K",
           "consumable_type": "drum",
           "yield": "53700",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4378,7 +4378,7 @@
           "color": "M",
           "consumable_type": "drum",
           "yield": "53700",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4386,7 +4386,7 @@
           "color": "Y",
           "consumable_type": "drum",
           "yield": "53700",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4394,7 +4394,7 @@
           "color": "C",
           "consumable_type": "toner",
           "yield": "15000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4402,7 +4402,7 @@
           "color": "K",
           "consumable_type": "toner",
           "yield": "22000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4410,7 +4410,7 @@
           "color": "M",
           "consumable_type": "toner",
           "yield": "15000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4418,7 +4418,7 @@
           "color": "Y",
           "consumable_type": "toner",
           "yield": "15000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4568,7 +4568,7 @@
           "color": "C",
           "consumable_type": "drum",
           "yield": "48000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4576,7 +4576,7 @@
           "color": "K",
           "consumable_type": "drum",
           "yield": "48000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4584,7 +4584,7 @@
           "color": "M",
           "consumable_type": "drum",
           "yield": "48000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4592,7 +4592,7 @@
           "color": "Y",
           "consumable_type": "drum",
           "yield": "48000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4600,7 +4600,7 @@
           "color": "C",
           "consumable_type": "toner",
           "yield": "12000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4608,7 +4608,7 @@
           "color": "K",
           "consumable_type": "toner",
           "yield": "16000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4616,7 +4616,7 @@
           "color": "M",
           "consumable_type": "toner",
           "yield": "12000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4624,7 +4624,7 @@
           "color": "Y",
           "consumable_type": "toner",
           "yield": "12000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         }
       ]
@@ -4639,7 +4639,7 @@
           "color": "FC-COL",
           "consumable_type": "drum",
           "yield": "103000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4647,7 +4647,7 @@
           "color": "FC-COL",
           "consumable_type": "drum",
           "yield": "150000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         }
       ]
@@ -4809,7 +4809,7 @@
           "color": "C",
           "consumable_type": "toner",
           "yield": "15000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4817,7 +4817,7 @@
           "color": "K",
           "consumable_type": "toner",
           "yield": "22000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4825,7 +4825,7 @@
           "color": "M",
           "consumable_type": "toner",
           "yield": "15000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4833,7 +4833,7 @@
           "color": "Y",
           "consumable_type": "toner",
           "yield": "15000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4880,7 +4880,7 @@
           "color": "MONO",
           "consumable_type": "drum",
           "yield": "60000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4896,7 +4896,7 @@
           "color": "MONO",
           "consumable_type": "toner",
           "yield": "25000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4919,7 +4919,7 @@
           "color": "C",
           "consumable_type": "toner",
           "yield": "15000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4927,7 +4927,7 @@
           "color": "K",
           "consumable_type": "toner",
           "yield": "26000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4935,7 +4935,7 @@
           "color": "M",
           "consumable_type": "toner",
           "yield": "15000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4943,7 +4943,7 @@
           "color": "Y",
           "consumable_type": "toner",
           "yield": "15000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         }
       ]
@@ -4958,7 +4958,7 @@
           "color": "MONO",
           "consumable_type": "toner",
           "yield": "6000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -4966,7 +4966,7 @@
           "color": "MONO",
           "consumable_type": "toner",
           "yield": "10000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         }
       ]
@@ -5133,7 +5133,7 @@
           "color": "MONO",
           "consumable_type": "drum",
           "yield": "40000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -6506,7 +6506,7 @@
           "color": "MONO",
           "consumable_type": "toner",
           "yield": "6000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {
@@ -6514,7 +6514,7 @@
           "color": "MONO",
           "consumable_type": "toner",
           "yield": "10000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         }
       ]
@@ -6529,7 +6529,7 @@
           "color": "MONO",
           "consumable_type": "toner",
           "yield": "17000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         }
       ]
@@ -7594,7 +7594,7 @@
           "color": "FC-COL",
           "consumable_type": "drum",
           "yield": "50000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         }
       ]
@@ -7609,7 +7609,7 @@
           "color": "FC-COL",
           "consumable_type": "toner",
           "yield": "6000",
-          "region_zone": "EX JPN",
+          "region_zone": "EXP JPN",
           "metered_sold": ""
         },
         {

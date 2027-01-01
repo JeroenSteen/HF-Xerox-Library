@@ -1,19 +1,36 @@
 Regions
 ---
-| Code    | Region               |
-|---------|----------------------|
-| AP      | Asia-Pacific         |
-| ANZ     | Australia/New Zealand|
-| Brazil  | Brazil               |
-| China   | China                |
-| EE      | Eastern Europe       |
-| EU      | Europe               |
-| JP      | Japan                |
-| Korea   | Korea                |
-| LA      | Latin America        |
-| MEA     | Middle East/Africa   |
-| NA      | North America        |
-| SEA     | South East Asia      |
+| Code        | Region                                                  |
+|-------------|---------------------------------------------------------|
+| **Asia & Pacific** | |
+| ASIA        | Asia                                                    |
+| AP          | Asia-Pacific                                            |
+| SEA         | South East Asia                                         |
+| **North & South America** | |
+| NA          | North America                                           |
+| NA/ESG      | North America / ESG                                     |
+| NA/W.EU     | North America / Western Europe                          |
+| USA         | United States                                           |
+| LA          | Latin America                                           |
+| Brazil      | Brazil                                                  |
+| **Europe, Middle East & Africa** | |
+| EUR         | Europe                                                  |
+| EE          | Eastern Europe                                          |
+| SA/E.EU     | South Asia / Eastern Europe                             |
+| SA/E.EU/MEA | South Asia / Eastern Europe / Middle East & Africa      |
+| MEA         | Middle East/Africa                                      |
+| **Japan, Korea & China** | |
+| JPN         | Japan                                                   |
+| KOR         | Korea                                                   |
+| CHN         | China                                                   |
+| **Oceania** | |
+| AUS         | Australia                                               |
+| ANZ         | Australia/New Zealand                                   |
+| **Global & Special Codes** | |
+| WW          | Worldwide                                               |
+| EXP         | Export                                                  |
+| DMO         | DMO                                                     |
+| METERED     | Metered billing                                         |
 
 Colors
 ---
